@@ -1,0 +1,19 @@
+configuration,trained_under,team,capture_rate_scripted_evader_blind,capture_rate_gap_probe_blind,capture_rate_gap_probe_aware,test_episodes
+reference,boundary-blind,1,1.0,0.2548828125,1.0,1024
+reference,boundary-blind,2,1.0,0.2451171875,1.0,1024
+reference,boundary-blind,3,1.0,0.2861328125,1.0,1024
+centralized critic,boundary-blind,1,1.0,0.20703125,1.0,1024
+centralized critic,boundary-blind,2,1.0,0.2255859375,1.0,1024
+centralized critic,boundary-blind,3,1.0,0.2333984375,1.0,1024
+six pursuers,boundary-blind,1,1.0,0.2646484375,1.0,1024
+six pursuers,boundary-blind,2,1.0,0.2900390625,1.0,1024
+six pursuers,boundary-blind,3,1.0,0.2763671875,1.0,1024
+reference,boundary-aware,1,1.0,0.24609375,1.0,1024
+reference,boundary-aware,2,1.0,0.125,1.0,1024
+reference,boundary-aware,3,1.0,0.2236328125,1.0,1024
+centralized critic,boundary-aware,1,1.0,0.1904296875,1.0,1024
+centralized critic,boundary-aware,2,1.0,0.1201171875,1.0,1024
+centralized critic,boundary-aware,3,0.994140625,0.0439453125,1.0,1024
+six pursuers,boundary-aware,1,1.0,0.2451171875,1.0,1024
+six pursuers,boundary-aware,2,1.0,0.2392578125,1.0,1024
+six pursuers,boundary-aware,3,1.0,0.24609375,1.0,1024

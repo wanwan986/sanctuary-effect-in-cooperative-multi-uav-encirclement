@@ -1,0 +1,7 @@
+target_speed_mps,target_acceleration_mps2,seed_block,share_captured_blind,share_uncaptured_within_1_m_of_corner,share_uncaptured_elsewhere_on_wall,share_uncaptured_off_wall,test_episodes
+6,3,1,0.265625,0.6875,0.046875,0.0,64
+6,3,2,0.265625,0.703125,0.03125,0.0,64
+8,3,1,0.0,0.6875,0.3125,0.0,64
+8,3,2,0.03125,0.671875,0.296875,0.0,64
+8,4,1,0.0,0.796875,0.203125,0.0,64
+8,4,2,0.0,0.78125,0.21875,0.0,64

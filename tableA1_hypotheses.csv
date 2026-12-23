@@ -1,0 +1,21 @@
+experiment,number,hypothesis,outcome,held
+Replay of 48 teams,1,"Regime (6, 3), held-out seed blocks: Δ > 0 under the boundary-blind criterion in at least 3 of 4",4 of 4,yes
+Replay of 48 teams,2,"Regime (6, 3), held-out seed blocks: Δ < 0 under the boundary-aware criterion in at least 3 of 4",4 of 4,yes
+Replay of 48 teams,3,"Regime (6, 3), held-out seed blocks: Δ with the boundary read as an exit below Δ under the boundary-blind criterion in at least 3 of 4",4 of 4,yes
+Replay of 48 teams,4,"Regimes (8, 3) and (8, 4), held-out seed blocks: Δ ≤ -0.20 under the boundary-aware criterion in at least 6 of 8",7 of 8,yes
+Replay of 48 teams,5,"Standard-trained teams of the held-out seed blocks, regimes (6, 3) and (8, 3): capture rate of at least 0.95 under the boundary-aware criterion in at least 7 of 8",8 of 8,yes
+Replay of 48 teams,6,"Regimes (6, 5) and (7, 2): Δ < 0 under the boundary-aware criterion in at least 4 of 6 seed blocks",6 of 6,yes
+Replay of 48 teams,7,"Regime (6, 3), held-out seed blocks: more departures of the target from the wall per step at the wall for the adversarially trained team in at least 3 of 4",4 of 4,yes
+Replay of 48 teams,8,"Adversarially trained teams of the held-out seed blocks, main regimes: at least 0.90 of the departures occur with all four pursuers on the wall line",1349 of 1349,yes
+Replay of 48 teams,9,"Main regimes, held-out seed blocks: share of steps at the wall with all four pursuers inside the altitude band lower for the adversarially trained team in at least 10 of 12",12 of 12,yes
+Retraining,1,"Regime (8, 3), primary: in each of three seed blocks both teams capture at least 0.90 of the episodes under the boundary-aware criterion, and the capture rate of the adversarially trained team is at most 0.05 below that of the standard-trained one",held,yes
+Retraining,2,"Regime (6, 3): the same rule",held,yes
+Retraining,3,"Regime (8, 3): the adversarially trained teams keep all four pursuers inside the altitude band in at least 0.80 of the steps at the wall",0.94 to 0.97,yes
+Retraining,4,"Regime (8, 4): at most one of the three adversarially trained teams captures less than 0.90 of the episodes against the straight-line or the potential-field evader",1 of 3,yes
+"Other critic, team size",1,"Teams trained under the boundary-blind criterion that capture the scripted evader in at least 0.80 of the episodes: at least 0.95 of the missed captures end on a wall, and at least 0.80 of them are captures under the boundary-aware criterion","held, 9 of 9 teams",yes
+"Other critic, team size",2,Teams trained under the boundary-aware criterion capture at least 0.90 of the episodes under that criterion,"held, 9 of 9 teams",yes
+"Other critic, team size",3,"Check of Proposition 1: with the target on a wall and no pursuer at its horizontal position, the boundary-blind criterion holds in no step of any test episode (all teams of this experiment, soft actor-critic included)","held, 24 of 24 teams",yes
+Soft actor-critic,1,The rule of hypothesis 1 for the other critic and team size,"not held, 0 of 3 teams",no
+Soft actor-critic,2,The rule of hypothesis 2 for the other critic and team size,"not held, 1 of 3 teams",no
+Public simulator,1,"Every team of the larger capture radius, scripted evader: at most 0.10 of the episodes captured under the boundary-blind criterion and at least 0.60 under the boundary-aware one","held, 6 of 6 teams",yes
+Public simulator,2,Success rate over the last 20 training iterations at most 0.10 for the teams trained under the boundary-blind criterion and at least 0.50 for those trained under the boundary-aware one,"held, 6 of 6 teams",yes

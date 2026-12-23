@@ -1,0 +1,61 @@
+evaders,target_speed_mps,target_acceleration_mps2,seed_block,distance_to_nearest_wall,share_of_steps
+scripted evaders,6,3,1,on the wall,0.002856036402362281
+scripted evaders,6,3,1,0-2 m,0.060364023622809564
+scripted evaders,6,3,1,2-6 m,0.07106205828250557
+scripted evaders,6,3,1,6-12 m,0.12726304579339723
+scripted evaders,6,3,1,beyond 12 m,0.7384548358989254
+scripted evaders,6,3,2,on the wall,0.002688829137130286
+scripted evaders,6,3,2,0-2 m,0.056514299682229284
+scripted evaders,6,3,2,2-6 m,0.07098508922023955
+scripted evaders,6,3,2,6-12 m,0.12877047176729406
+scripted evaders,6,3,2,beyond 12 m,0.7410413101931068
+scripted evaders,8,3,1,on the wall,0.005439974524997346
+scripted evaders,8,3,1,0-2 m,0.09632735378409936
+scripted evaders,8,3,1,2-6 m,0.10906485511092241
+scripted evaders,8,3,1,6-12 m,0.16269504298906698
+scripted evaders,8,3,1,beyond 12 m,0.6264727735909139
+scripted evaders,8,3,2,on the wall,0.005120902593312704
+scripted evaders,8,3,2,0-2 m,0.0931073198784128
+scripted evaders,8,3,2,2-6 m,0.10953802338636799
+scripted evaders,8,3,2,6-12 m,0.15726921707697786
+scripted evaders,8,3,2,beyond 12 m,0.6349645370649286
+scripted evaders,8,4,1,on the wall,0.004603761706146218
+scripted evaders,8,4,1,0-2 m,0.0794837491146612
+scripted evaders,8,4,1,2-6 m,0.09514440859368851
+scripted evaders,8,4,1,6-12 m,0.14991736837963326
+scripted evaders,8,4,1,beyond 12 m,0.6708507122058708
+scripted evaders,8,4,2,on the wall,0.004939689833429064
+scripted evaders,8,4,2,0-2 m,0.08190695002871913
+scripted evaders,8,4,2,2-6 m,0.09592188397472717
+scripted evaders,8,4,2,6-12 m,0.1495309209266705
+scripted evaders,8,4,2,beyond 12 m,0.6677005552364541
+gap probe,6,3,1,on the wall,0.8335032626427407
+gap probe,6,3,1,0-2 m,0.006287384448069603
+gap probe,6,3,1,2-6 m,0.013322457857531268
+gap probe,6,3,1,6-12 m,0.027868406742794997
+gap probe,6,3,1,beyond 12 m,0.11901848830886351
+gap probe,6,3,2,on the wall,0.8344572842183741
+gap probe,6,3,2,0-2 m,0.006438713612796096
+gap probe,6,3,2,2-6 m,0.012741875360059643
+gap probe,6,3,2,6-12 m,0.026364837846080857
+gap probe,6,3,2,beyond 12 m,0.11999728896268935
+gap probe,8,3,1,on the wall,0.87671875
+gap probe,8,3,1,0-2 m,0.0050260416666666665
+gap probe,8,3,1,2-6 m,0.010572916666666666
+gap probe,8,3,1,6-12 m,0.02140625
+gap probe,8,3,1,beyond 12 m,0.08627604166666666
+gap probe,8,3,2,on the wall,0.8784135066327214
+gap probe,8,3,2,0-2 m,0.005145383893876457
+gap probe,8,3,2,2-6 m,0.010612354281120192
+gap probe,8,3,2,6-12 m,0.020393943454374917
+gap probe,8,3,2,beyond 12 m,0.08543481173790701
+gap probe,8,4,1,on the wall,0.8870833333333333
+gap probe,8,4,1,0-2 m,0.005052083333333333
+gap probe,8,4,1,2-6 m,0.010104166666666666
+gap probe,8,4,1,6-12 m,0.018619791666666666
+gap probe,8,4,1,beyond 12 m,0.079140625
+gap probe,8,4,2,on the wall,0.886640625
+gap probe,8,4,2,0-2 m,0.004895833333333334
+gap probe,8,4,2,2-6 m,0.010026041666666667
+gap probe,8,4,2,6-12 m,0.018671875
+gap probe,8,4,2,beyond 12 m,0.079765625

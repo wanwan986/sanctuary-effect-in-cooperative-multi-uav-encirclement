@@ -1,0 +1,5 @@
+panel,criterion,workspace_side_m,wall_clearance_m,d_min_m,d_max_m,gap_threshold_rad,gap_strictly_below_threshold,window_side_m,cells_per_side,closed_form_strip_width_m,closed_form_area_share_four_corners
+b,Testbed criterion,100.0,0.0,0.0,12.0,2.4,no,30.0,181,0.0,
+c,Stand-off 6 m,100.0,0.0,6.0,12.0,2.4,no,30.0,181,2.1741465268600417,
+d,Clearance 5 m,100.0,5.0,0.0,12.0,2.4,no,30.0,181,5.0,
+e,Ring 32-48 m,400.0,0.0,32.0,48.0,3.141592653589793,yes,100.0,181,,0.020106192982974676

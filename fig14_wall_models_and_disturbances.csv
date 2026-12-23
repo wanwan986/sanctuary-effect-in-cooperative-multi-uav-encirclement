@@ -1,0 +1,129 @@
+target_speed_mps,target_acceleration_mps2,seed_block,training,trained_under,environment_variant,capture_rate_blind,capture_rate_aware,share_of_uncaptured_ending_within_1_m_of_wall,test_episodes
+6,3,1,standard,boundary-blind,baseline,0.23828125,,1.0,512
+6,3,1,standard,boundary-blind,bounce e=1,0.912109375,,0.511,512
+6,3,1,standard,boundary-blind,bounce e=0.5,0.328125,,0.997,512
+6,3,1,standard,boundary-blind,lag 0.2 s,0.228515625,,1.0,512
+6,3,1,standard,boundary-blind,lag 0.5 s,0.173828125,,1.0,512
+6,3,1,standard,boundary-blind,noise 0.5 m,0.236328125,,1.0,512
+6,3,1,standard,boundary-blind,noise 1 m,0.23046875,,1.0,512
+6,3,1,standard,boundary-blind,delay 1 step,0.23046875,,1.0,512
+6,3,2,standard,boundary-blind,baseline,0.244140625,,1.0,512
+6,3,2,standard,boundary-blind,bounce e=1,0.83984375,,0.768,512
+6,3,2,standard,boundary-blind,bounce e=0.5,0.248046875,,1.0,512
+6,3,2,standard,boundary-blind,lag 0.2 s,0.234375,,1.0,512
+6,3,2,standard,boundary-blind,lag 0.5 s,0.171875,,1.0,512
+6,3,2,standard,boundary-blind,noise 0.5 m,0.2421875,,1.0,512
+6,3,2,standard,boundary-blind,noise 1 m,0.23828125,,1.0,512
+6,3,2,standard,boundary-blind,delay 1 step,0.234375,,1.0,512
+8,3,1,standard,boundary-blind,baseline,0.013671875,,1.0,512
+8,3,1,standard,boundary-blind,bounce e=1,0.333984375,,0.384,512
+8,3,1,standard,boundary-blind,bounce e=0.5,0.046875,,0.98,512
+8,3,1,standard,boundary-blind,lag 0.2 s,0.013671875,,1.0,512
+8,3,1,standard,boundary-blind,lag 0.5 s,0.0,,1.0,512
+8,3,1,standard,boundary-blind,noise 0.5 m,0.013671875,,1.0,512
+8,3,1,standard,boundary-blind,noise 1 m,0.013671875,,1.0,512
+8,3,1,standard,boundary-blind,delay 1 step,0.013671875,,1.0,512
+8,3,2,standard,boundary-blind,baseline,0.01171875,,1.0,512
+8,3,2,standard,boundary-blind,bounce e=1,0.328125,,0.337,512
+8,3,2,standard,boundary-blind,bounce e=0.5,0.01953125,,1.0,512
+8,3,2,standard,boundary-blind,lag 0.2 s,0.005859375,,1.0,512
+8,3,2,standard,boundary-blind,lag 0.5 s,0.001953125,,1.0,512
+8,3,2,standard,boundary-blind,noise 0.5 m,0.01171875,,0.998,512
+8,3,2,standard,boundary-blind,noise 1 m,0.01171875,,1.0,512
+8,3,2,standard,boundary-blind,delay 1 step,0.00390625,,1.0,512
+6,3,1,standard,boundary-aware,baseline,,1.0,,512
+6,3,1,standard,boundary-aware,bounce e=1,,1.0,,512
+6,3,1,standard,boundary-aware,bounce e=0.5,,1.0,,512
+6,3,1,standard,boundary-aware,lag 0.2 s,,1.0,,512
+6,3,1,standard,boundary-aware,lag 0.5 s,,1.0,,512
+6,3,1,standard,boundary-aware,noise 0.5 m,,1.0,,512
+6,3,1,standard,boundary-aware,noise 1 m,,1.0,,512
+6,3,1,standard,boundary-aware,delay 1 step,,1.0,,512
+6,3,2,standard,boundary-aware,baseline,,1.0,,512
+6,3,2,standard,boundary-aware,bounce e=1,,1.0,,512
+6,3,2,standard,boundary-aware,bounce e=0.5,,1.0,,512
+6,3,2,standard,boundary-aware,lag 0.2 s,,1.0,,512
+6,3,2,standard,boundary-aware,lag 0.5 s,,1.0,,512
+6,3,2,standard,boundary-aware,noise 0.5 m,,1.0,,512
+6,3,2,standard,boundary-aware,noise 1 m,,1.0,,512
+6,3,2,standard,boundary-aware,delay 1 step,,1.0,,512
+6,3,3,standard,boundary-aware,baseline,,1.0,,512
+6,3,3,standard,boundary-aware,bounce e=1,,1.0,,512
+6,3,3,standard,boundary-aware,bounce e=0.5,,1.0,,512
+6,3,3,standard,boundary-aware,lag 0.2 s,,1.0,,512
+6,3,3,standard,boundary-aware,lag 0.5 s,,1.0,,512
+6,3,3,standard,boundary-aware,noise 0.5 m,,1.0,,512
+6,3,3,standard,boundary-aware,noise 1 m,,1.0,,512
+6,3,3,standard,boundary-aware,delay 1 step,,1.0,,512
+8,3,1,standard,boundary-aware,baseline,,1.0,,512
+8,3,1,standard,boundary-aware,bounce e=1,,0.631,,512
+8,3,1,standard,boundary-aware,bounce e=0.5,,1.0,,512
+8,3,1,standard,boundary-aware,lag 0.2 s,,1.0,,512
+8,3,1,standard,boundary-aware,lag 0.5 s,,1.0,,512
+8,3,1,standard,boundary-aware,noise 0.5 m,,1.0,,512
+8,3,1,standard,boundary-aware,noise 1 m,,1.0,,512
+8,3,1,standard,boundary-aware,delay 1 step,,1.0,,512
+8,3,2,standard,boundary-aware,baseline,,1.0,,512
+8,3,2,standard,boundary-aware,bounce e=1,,0.494,,512
+8,3,2,standard,boundary-aware,bounce e=0.5,,0.998,,512
+8,3,2,standard,boundary-aware,lag 0.2 s,,1.0,,512
+8,3,2,standard,boundary-aware,lag 0.5 s,,1.0,,512
+8,3,2,standard,boundary-aware,noise 0.5 m,,1.0,,512
+8,3,2,standard,boundary-aware,noise 1 m,,1.0,,512
+8,3,2,standard,boundary-aware,delay 1 step,,1.0,,512
+8,3,3,standard,boundary-aware,baseline,,0.955,,512
+8,3,3,standard,boundary-aware,bounce e=1,,0.625,,512
+8,3,3,standard,boundary-aware,bounce e=0.5,,0.988,,512
+8,3,3,standard,boundary-aware,lag 0.2 s,,0.955,,512
+8,3,3,standard,boundary-aware,lag 0.5 s,,0.957,,512
+8,3,3,standard,boundary-aware,noise 0.5 m,,0.955,,512
+8,3,3,standard,boundary-aware,noise 1 m,,0.957,,512
+8,3,3,standard,boundary-aware,delay 1 step,,0.951,,512
+6,3,1,adversarial,boundary-aware,baseline,,1.0,,512
+6,3,1,adversarial,boundary-aware,bounce e=1,,1.0,,512
+6,3,1,adversarial,boundary-aware,bounce e=0.5,,1.0,,512
+6,3,1,adversarial,boundary-aware,lag 0.2 s,,1.0,,512
+6,3,1,adversarial,boundary-aware,lag 0.5 s,,1.0,,512
+6,3,1,adversarial,boundary-aware,noise 0.5 m,,1.0,,512
+6,3,1,adversarial,boundary-aware,noise 1 m,,1.0,,512
+6,3,1,adversarial,boundary-aware,delay 1 step,,1.0,,512
+6,3,2,adversarial,boundary-aware,baseline,,1.0,,512
+6,3,2,adversarial,boundary-aware,bounce e=1,,1.0,,512
+6,3,2,adversarial,boundary-aware,bounce e=0.5,,1.0,,512
+6,3,2,adversarial,boundary-aware,lag 0.2 s,,1.0,,512
+6,3,2,adversarial,boundary-aware,lag 0.5 s,,1.0,,512
+6,3,2,adversarial,boundary-aware,noise 0.5 m,,1.0,,512
+6,3,2,adversarial,boundary-aware,noise 1 m,,1.0,,512
+6,3,2,adversarial,boundary-aware,delay 1 step,,1.0,,512
+6,3,3,adversarial,boundary-aware,baseline,,1.0,,512
+6,3,3,adversarial,boundary-aware,bounce e=1,,1.0,,512
+6,3,3,adversarial,boundary-aware,bounce e=0.5,,1.0,,512
+6,3,3,adversarial,boundary-aware,lag 0.2 s,,1.0,,512
+6,3,3,adversarial,boundary-aware,lag 0.5 s,,1.0,,512
+6,3,3,adversarial,boundary-aware,noise 0.5 m,,1.0,,512
+6,3,3,adversarial,boundary-aware,noise 1 m,,1.0,,512
+6,3,3,adversarial,boundary-aware,delay 1 step,,1.0,,512
+8,3,1,adversarial,boundary-aware,baseline,,1.0,,512
+8,3,1,adversarial,boundary-aware,bounce e=1,,0.602,,512
+8,3,1,adversarial,boundary-aware,bounce e=0.5,,1.0,,512
+8,3,1,adversarial,boundary-aware,lag 0.2 s,,1.0,,512
+8,3,1,adversarial,boundary-aware,lag 0.5 s,,1.0,,512
+8,3,1,adversarial,boundary-aware,noise 0.5 m,,1.0,,512
+8,3,1,adversarial,boundary-aware,noise 1 m,,1.0,,512
+8,3,1,adversarial,boundary-aware,delay 1 step,,1.0,,512
+8,3,2,adversarial,boundary-aware,baseline,,1.0,,512
+8,3,2,adversarial,boundary-aware,bounce e=1,,0.629,,512
+8,3,2,adversarial,boundary-aware,bounce e=0.5,,0.998,,512
+8,3,2,adversarial,boundary-aware,lag 0.2 s,,1.0,,512
+8,3,2,adversarial,boundary-aware,lag 0.5 s,,1.0,,512
+8,3,2,adversarial,boundary-aware,noise 0.5 m,,1.0,,512
+8,3,2,adversarial,boundary-aware,noise 1 m,,1.0,,512
+8,3,2,adversarial,boundary-aware,delay 1 step,,1.0,,512
+8,3,3,adversarial,boundary-aware,baseline,,1.0,,512
+8,3,3,adversarial,boundary-aware,bounce e=1,,0.645,,512
+8,3,3,adversarial,boundary-aware,bounce e=0.5,,1.0,,512
+8,3,3,adversarial,boundary-aware,lag 0.2 s,,1.0,,512
+8,3,3,adversarial,boundary-aware,lag 0.5 s,,1.0,,512
+8,3,3,adversarial,boundary-aware,noise 0.5 m,,1.0,,512
+8,3,3,adversarial,boundary-aware,noise 1 m,,1.0,,512
+8,3,3,adversarial,boundary-aware,delay 1 step,,1.0,,512

@@ -1,0 +1,13 @@
+trained_under,team,evader,capture_rate_blind,capture_rate_aware,share_of_steps_on_boundary,test_episodes
+boundary-blind,1,scripted evader,0.00390625,0.849609375,0.5714593156339874,512
+boundary-blind,1,gap probe,0.0,0.83203125,0.93986328125,512
+boundary-blind,2,scripted evader,0.005859375,0.865234375,0.5556099567184348,512
+boundary-blind,2,gap probe,0.0,0.8046875,0.940625,512
+boundary-blind,3,scripted evader,0.017578125,0.857421875,0.5575141154020185,512
+boundary-blind,3,gap probe,0.0,0.841796875,0.94052734375,512
+boundary-aware,1,scripted evader,0.0078125,0.7109375,0.49392887267306146,512
+boundary-aware,1,gap probe,0.0,0.802734375,0.93888671875,512
+boundary-aware,2,scripted evader,0.015625,0.68359375,0.4681102129919169,512
+boundary-aware,2,gap probe,0.0,0.787109375,0.93833984375,512
+boundary-aware,3,scripted evader,0.01171875,0.7734375,0.5243904831022106,512
+boundary-aware,3,gap probe,0.0,0.8515625,0.9384765625,512

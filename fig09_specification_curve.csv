@@ -1,0 +1,541 @@
+boundary_treatment,gap_threshold_rad,capture_radius_m,hold_time_s,target_speed_mps,target_acceleration_mps2,effect,setting_used_in_paper
+boundary read as an exit,2.0,8.0,1.0,6,3,-0.005696614583333333,no
+boundary read as an exit,2.0,8.0,1.0,6,5,0.027669270833333332,no
+boundary read as an exit,2.0,8.0,1.0,7,2,0.056966145833333336,no
+boundary read as an exit,2.0,8.0,1.0,8,3,0.00244140625,no
+boundary read as an exit,2.0,8.0,1.0,8,4,0.0,no
+boundary read as an exit,2.0,8.0,2.0,6,3,-0.006998697916666667,no
+boundary read as an exit,2.0,8.0,2.0,6,5,0.029622395833333332,no
+boundary read as an exit,2.0,8.0,2.0,7,2,0.051106770833333336,no
+boundary read as an exit,2.0,8.0,2.0,8,3,0.0016276041666666667,no
+boundary read as an exit,2.0,8.0,2.0,8,4,0.0,no
+boundary read as an exit,2.0,8.0,4.0,6,3,0.005859375,no
+boundary read as an exit,2.0,8.0,4.0,6,5,0.021484375,no
+boundary read as an exit,2.0,8.0,4.0,7,2,0.045247395833333336,no
+boundary read as an exit,2.0,8.0,4.0,8,3,0.0008138020833333334,no
+boundary read as an exit,2.0,8.0,4.0,8,4,0.0,no
+boundary read as an exit,2.0,12.0,1.0,6,3,0.014811197916666666,no
+boundary read as an exit,2.0,12.0,1.0,6,5,0.0302734375,no
+boundary read as an exit,2.0,12.0,1.0,7,2,0.049479166666666664,no
+boundary read as an exit,2.0,12.0,1.0,8,3,0.007975260416666666,no
+boundary read as an exit,2.0,12.0,1.0,8,4,0.00016276041666666666,no
+boundary read as an exit,2.0,12.0,2.0,6,3,0.018229166666666668,no
+boundary read as an exit,2.0,12.0,2.0,6,5,0.03125,no
+boundary read as an exit,2.0,12.0,2.0,7,2,0.061848958333333336,no
+boundary read as an exit,2.0,12.0,2.0,8,3,0.005533854166666667,no
+boundary read as an exit,2.0,12.0,2.0,8,4,0.00016276041666666666,no
+boundary read as an exit,2.0,12.0,4.0,6,3,0.03173828125,no
+boundary read as an exit,2.0,12.0,4.0,6,5,0.029947916666666668,no
+boundary read as an exit,2.0,12.0,4.0,7,2,0.068359375,no
+boundary read as an exit,2.0,12.0,4.0,8,3,0.00390625,no
+boundary read as an exit,2.0,12.0,4.0,8,4,0.0,no
+boundary read as an exit,2.0,16.0,1.0,6,3,0.009440104166666666,no
+boundary read as an exit,2.0,16.0,1.0,6,5,0.032877604166666664,no
+boundary read as an exit,2.0,16.0,1.0,7,2,0.037434895833333336,no
+boundary read as an exit,2.0,16.0,1.0,8,3,-0.005045572916666667,no
+boundary read as an exit,2.0,16.0,1.0,8,4,-0.0048828125,no
+boundary read as an exit,2.0,16.0,2.0,6,3,0.009440104166666666,no
+boundary read as an exit,2.0,16.0,2.0,6,5,0.035481770833333336,no
+boundary read as an exit,2.0,16.0,2.0,7,2,0.059244791666666664,no
+boundary read as an exit,2.0,16.0,2.0,8,3,-0.00439453125,no
+boundary read as an exit,2.0,16.0,2.0,8,4,-0.00390625,no
+boundary read as an exit,2.0,16.0,4.0,6,3,0.029622395833333332,no
+boundary read as an exit,2.0,16.0,4.0,6,5,0.027669270833333332,no
+boundary read as an exit,2.0,16.0,4.0,7,2,0.07747395833333333,no
+boundary read as an exit,2.0,16.0,4.0,8,3,0.0009765625,no
+boundary read as an exit,2.0,16.0,4.0,8,4,-0.0009765625,no
+boundary read as an exit,2.4,8.0,1.0,6,3,-0.00244140625,no
+boundary read as an exit,2.4,8.0,1.0,6,5,0.027994791666666668,no
+boundary read as an exit,2.4,8.0,1.0,7,2,0.054361979166666664,no
+boundary read as an exit,2.4,8.0,1.0,8,3,0.00341796875,no
+boundary read as an exit,2.4,8.0,1.0,8,4,0.0,no
+boundary read as an exit,2.4,8.0,2.0,6,3,-0.007486979166666667,no
+boundary read as an exit,2.4,8.0,2.0,6,5,0.025716145833333332,no
+boundary read as an exit,2.4,8.0,2.0,7,2,0.052734375,no
+boundary read as an exit,2.4,8.0,2.0,8,3,0.001953125,no
+boundary read as an exit,2.4,8.0,2.0,8,4,0.0,no
+boundary read as an exit,2.4,8.0,4.0,6,3,-0.005045572916666667,no
+boundary read as an exit,2.4,8.0,4.0,6,5,0.022135416666666668,no
+boundary read as an exit,2.4,8.0,4.0,7,2,0.05078125,no
+boundary read as an exit,2.4,8.0,4.0,8,3,0.0006510416666666666,no
+boundary read as an exit,2.4,8.0,4.0,8,4,0.0,no
+boundary read as an exit,2.4,12.0,1.0,6,3,0.00830078125,no
+boundary read as an exit,2.4,12.0,1.0,6,5,0.020833333333333332,no
+boundary read as an exit,2.4,12.0,1.0,7,2,0.020833333333333332,no
+boundary read as an exit,2.4,12.0,1.0,8,3,0.008463541666666666,no
+boundary read as an exit,2.4,12.0,1.0,8,4,-0.00048828125,no
+boundary read as an exit,2.4,12.0,2.0,6,3,0.016438802083333332,yes
+boundary read as an exit,2.4,12.0,2.0,6,5,0.0234375,yes
+boundary read as an exit,2.4,12.0,2.0,7,2,0.029947916666666668,yes
+boundary read as an exit,2.4,12.0,2.0,8,3,0.007486979166666667,yes
+boundary read as an exit,2.4,12.0,2.0,8,4,-0.00016276041666666666,yes
+boundary read as an exit,2.4,12.0,4.0,6,3,0.016764322916666668,no
+boundary read as an exit,2.4,12.0,4.0,6,5,0.033203125,no
+boundary read as an exit,2.4,12.0,4.0,7,2,0.0390625,no
+boundary read as an exit,2.4,12.0,4.0,8,3,0.007161458333333333,no
+boundary read as an exit,2.4,12.0,4.0,8,4,-0.00016276041666666666,no
+boundary read as an exit,2.4,16.0,1.0,6,3,0.0030924479166666665,no
+boundary read as an exit,2.4,16.0,1.0,6,5,0.011067708333333334,no
+boundary read as an exit,2.4,16.0,1.0,7,2,0.013346354166666666,no
+boundary read as an exit,2.4,16.0,1.0,8,3,0.0,no
+boundary read as an exit,2.4,16.0,1.0,8,4,-0.0078125,no
+boundary read as an exit,2.4,16.0,2.0,6,3,0.005696614583333333,no
+boundary read as an exit,2.4,16.0,2.0,6,5,0.0078125,no
+boundary read as an exit,2.4,16.0,2.0,7,2,0.017903645833333332,no
+boundary read as an exit,2.4,16.0,2.0,8,3,0.0009765625,no
+boundary read as an exit,2.4,16.0,2.0,8,4,-0.0078125,no
+boundary read as an exit,2.4,16.0,4.0,6,3,0.013346354166666666,no
+boundary read as an exit,2.4,16.0,4.0,6,5,0.025390625,no
+boundary read as an exit,2.4,16.0,4.0,7,2,0.0341796875,no
+boundary read as an exit,2.4,16.0,4.0,8,3,0.005045572916666667,no
+boundary read as an exit,2.4,16.0,4.0,8,4,-0.006673177083333333,no
+boundary read as an exit,2.8,8.0,1.0,6,3,-0.00016276041666666666,no
+boundary read as an exit,2.8,8.0,1.0,6,5,0.029947916666666668,no
+boundary read as an exit,2.8,8.0,1.0,7,2,0.057942708333333336,no
+boundary read as an exit,2.8,8.0,1.0,8,3,0.0037434895833333335,no
+boundary read as an exit,2.8,8.0,1.0,8,4,0.0,no
+boundary read as an exit,2.8,8.0,2.0,6,3,-0.00732421875,no
+boundary read as an exit,2.8,8.0,2.0,6,5,0.0263671875,no
+boundary read as an exit,2.8,8.0,2.0,7,2,0.051106770833333336,no
+boundary read as an exit,2.8,8.0,2.0,8,3,0.0022786458333333335,no
+boundary read as an exit,2.8,8.0,2.0,8,4,0.0,no
+boundary read as an exit,2.8,8.0,4.0,6,3,-0.00341796875,no
+boundary read as an exit,2.8,8.0,4.0,6,5,0.022786458333333332,no
+boundary read as an exit,2.8,8.0,4.0,7,2,0.05859375,no
+boundary read as an exit,2.8,8.0,4.0,8,3,0.0011393229166666667,no
+boundary read as an exit,2.8,8.0,4.0,8,4,0.0,no
+boundary read as an exit,2.8,12.0,1.0,6,3,0.0068359375,no
+boundary read as an exit,2.8,12.0,1.0,6,5,0.023111979166666668,no
+boundary read as an exit,2.8,12.0,1.0,7,2,0.013671875,no
+boundary read as an exit,2.8,12.0,1.0,8,3,0.008138020833333334,no
+boundary read as an exit,2.8,12.0,1.0,8,4,-0.0027669270833333335,no
+boundary read as an exit,2.8,12.0,2.0,6,3,0.0107421875,no
+boundary read as an exit,2.8,12.0,2.0,6,5,0.024739583333333332,no
+boundary read as an exit,2.8,12.0,2.0,7,2,0.020182291666666668,no
+boundary read as an exit,2.8,12.0,2.0,8,3,0.006998697916666667,no
+boundary read as an exit,2.8,12.0,2.0,8,4,-0.0017903645833333333,no
+boundary read as an exit,2.8,12.0,4.0,6,3,0.020182291666666668,no
+boundary read as an exit,2.8,12.0,4.0,6,5,0.0263671875,no
+boundary read as an exit,2.8,12.0,4.0,7,2,0.03125,no
+boundary read as an exit,2.8,12.0,4.0,8,3,0.005696614583333333,no
+boundary read as an exit,2.8,12.0,4.0,8,4,-0.0011393229166666667,no
+boundary read as an exit,2.8,16.0,1.0,6,3,0.0016276041666666667,no
+boundary read as an exit,2.8,16.0,1.0,6,5,0.008138020833333334,no
+boundary read as an exit,2.8,16.0,1.0,7,2,0.008463541666666666,no
+boundary read as an exit,2.8,16.0,1.0,8,3,-0.0032552083333333335,no
+boundary read as an exit,2.8,16.0,1.0,8,4,-0.012369791666666666,no
+boundary read as an exit,2.8,16.0,2.0,6,3,0.00537109375,no
+boundary read as an exit,2.8,16.0,2.0,6,5,0.013020833333333334,no
+boundary read as an exit,2.8,16.0,2.0,7,2,0.012044270833333334,no
+boundary read as an exit,2.8,16.0,2.0,8,3,-0.0013020833333333333,no
+boundary read as an exit,2.8,16.0,2.0,8,4,-0.012369791666666666,no
+boundary read as an exit,2.8,16.0,4.0,6,3,0.01708984375,no
+boundary read as an exit,2.8,16.0,4.0,6,5,0.018229166666666668,no
+boundary read as an exit,2.8,16.0,4.0,7,2,0.021809895833333332,no
+boundary read as an exit,2.8,16.0,4.0,8,3,0.0009765625,no
+boundary read as an exit,2.8,16.0,4.0,8,4,-0.013834635416666666,no
+boundary read as an exit,3.1,8.0,1.0,6,3,0.0,no
+boundary read as an exit,3.1,8.0,1.0,6,5,0.030598958333333332,no
+boundary read as an exit,3.1,8.0,1.0,7,2,0.060546875,no
+boundary read as an exit,3.1,8.0,1.0,8,3,0.00341796875,no
+boundary read as an exit,3.1,8.0,1.0,8,4,0.0,no
+boundary read as an exit,3.1,8.0,2.0,6,3,-0.005045572916666667,no
+boundary read as an exit,3.1,8.0,2.0,6,5,0.025065104166666668,no
+boundary read as an exit,3.1,8.0,2.0,7,2,0.0517578125,no
+boundary read as an exit,3.1,8.0,2.0,8,3,0.0021158854166666665,no
+boundary read as an exit,3.1,8.0,2.0,8,4,0.0,no
+boundary read as an exit,3.1,8.0,4.0,6,3,-0.00244140625,no
+boundary read as an exit,3.1,8.0,4.0,6,5,0.021809895833333332,no
+boundary read as an exit,3.1,8.0,4.0,7,2,0.0595703125,no
+boundary read as an exit,3.1,8.0,4.0,8,3,0.0009765625,no
+boundary read as an exit,3.1,8.0,4.0,8,4,0.0,no
+boundary read as an exit,3.1,12.0,1.0,6,3,0.007975260416666666,no
+boundary read as an exit,3.1,12.0,1.0,6,5,0.0224609375,no
+boundary read as an exit,3.1,12.0,1.0,7,2,0.015950520833333332,no
+boundary read as an exit,3.1,12.0,1.0,8,3,0.006998697916666667,no
+boundary read as an exit,3.1,12.0,1.0,8,4,-0.0026041666666666665,no
+boundary read as an exit,3.1,12.0,2.0,6,3,0.012369791666666666,no
+boundary read as an exit,3.1,12.0,2.0,6,5,0.018880208333333332,no
+boundary read as an exit,3.1,12.0,2.0,7,2,0.018229166666666668,no
+boundary read as an exit,3.1,12.0,2.0,8,3,0.007486979166666667,no
+boundary read as an exit,3.1,12.0,2.0,8,4,-0.0022786458333333335,no
+boundary read as an exit,3.1,12.0,4.0,6,3,0.0205078125,no
+boundary read as an exit,3.1,12.0,4.0,6,5,0.026692708333333332,no
+boundary read as an exit,3.1,12.0,4.0,7,2,0.027994791666666668,no
+boundary read as an exit,3.1,12.0,4.0,8,3,0.00537109375,no
+boundary read as an exit,3.1,12.0,4.0,8,4,-0.0016276041666666667,no
+boundary read as an exit,3.1,16.0,1.0,6,3,0.004231770833333333,no
+boundary read as an exit,3.1,16.0,1.0,6,5,0.0068359375,no
+boundary read as an exit,3.1,16.0,1.0,7,2,0.007161458333333333,no
+boundary read as an exit,3.1,16.0,1.0,8,3,-0.0021158854166666665,no
+boundary read as an exit,3.1,16.0,1.0,8,4,-0.01513671875,no
+boundary read as an exit,3.1,16.0,2.0,6,3,0.005859375,no
+boundary read as an exit,3.1,16.0,2.0,6,5,0.012044270833333334,no
+boundary read as an exit,3.1,16.0,2.0,7,2,0.011067708333333334,no
+boundary read as an exit,3.1,16.0,2.0,8,3,-0.00016276041666666666,no
+boundary read as an exit,3.1,16.0,2.0,8,4,-0.01513671875,no
+boundary read as an exit,3.1,16.0,4.0,6,3,0.016276041666666668,no
+boundary read as an exit,3.1,16.0,4.0,6,5,0.0166015625,no
+boundary read as an exit,3.1,16.0,4.0,7,2,0.017252604166666668,no
+boundary read as an exit,3.1,16.0,4.0,8,3,-0.0006510416666666666,no
+boundary read as an exit,3.1,16.0,4.0,8,4,-0.014811197916666666,no
+boundary-blind criterion,2.0,8.0,1.0,6,3,0.13720703125,no
+boundary-blind criterion,2.0,8.0,1.0,6,5,0.17903645833333334,no
+boundary-blind criterion,2.0,8.0,1.0,7,2,0.23697916666666666,no
+boundary-blind criterion,2.0,8.0,1.0,8,3,0.004069010416666667,no
+boundary-blind criterion,2.0,8.0,1.0,8,4,0.0,no
+boundary-blind criterion,2.0,8.0,2.0,6,3,0.11588541666666667,no
+boundary-blind criterion,2.0,8.0,2.0,6,5,0.16243489583333334,no
+boundary-blind criterion,2.0,8.0,2.0,7,2,0.2275390625,no
+boundary-blind criterion,2.0,8.0,2.0,8,3,0.0022786458333333335,no
+boundary-blind criterion,2.0,8.0,2.0,8,4,0.0,no
+boundary-blind criterion,2.0,8.0,4.0,6,3,0.08561197916666667,no
+boundary-blind criterion,2.0,8.0,4.0,6,5,0.10709635416666667,no
+boundary-blind criterion,2.0,8.0,4.0,7,2,0.20768229166666666,no
+boundary-blind criterion,2.0,8.0,4.0,8,3,0.0009765625,no
+boundary-blind criterion,2.0,8.0,4.0,8,4,0.0,no
+boundary-blind criterion,2.0,12.0,1.0,6,3,0.15983072916666666,no
+boundary-blind criterion,2.0,12.0,1.0,6,5,0.2138671875,no
+boundary-blind criterion,2.0,12.0,1.0,7,2,0.21321614583333334,no
+boundary-blind criterion,2.0,12.0,1.0,8,3,0.010091145833333334,no
+boundary-blind criterion,2.0,12.0,1.0,8,4,0.00016276041666666666,no
+boundary-blind criterion,2.0,12.0,2.0,6,3,0.15885416666666666,no
+boundary-blind criterion,2.0,12.0,2.0,6,5,0.2119140625,no
+boundary-blind criterion,2.0,12.0,2.0,7,2,0.22265625,no
+boundary-blind criterion,2.0,12.0,2.0,8,3,0.006510416666666667,no
+boundary-blind criterion,2.0,12.0,2.0,8,4,0.00016276041666666666,no
+boundary-blind criterion,2.0,12.0,4.0,6,3,0.14697265625,no
+boundary-blind criterion,2.0,12.0,4.0,6,5,0.15885416666666666,no
+boundary-blind criterion,2.0,12.0,4.0,7,2,0.22623697916666666,no
+boundary-blind criterion,2.0,12.0,4.0,8,3,0.00439453125,no
+boundary-blind criterion,2.0,12.0,4.0,8,4,0.0,no
+boundary-blind criterion,2.0,16.0,1.0,6,3,0.14925130208333334,no
+boundary-blind criterion,2.0,16.0,1.0,6,5,0.20963541666666666,no
+boundary-blind criterion,2.0,16.0,1.0,7,2,0.19401041666666666,no
+boundary-blind criterion,2.0,16.0,1.0,8,3,-0.0029296875,no
+boundary-blind criterion,2.0,16.0,1.0,8,4,-0.0048828125,no
+boundary-blind criterion,2.0,16.0,2.0,6,3,0.14599609375,no
+boundary-blind criterion,2.0,16.0,2.0,6,5,0.21321614583333334,no
+boundary-blind criterion,2.0,16.0,2.0,7,2,0.21549479166666666,no
+boundary-blind criterion,2.0,16.0,2.0,8,3,-0.00341796875,no
+boundary-blind criterion,2.0,16.0,2.0,8,4,-0.00390625,no
+boundary-blind criterion,2.0,16.0,4.0,6,3,0.14306640625,no
+boundary-blind criterion,2.0,16.0,4.0,6,5,0.15657552083333334,no
+boundary-blind criterion,2.0,16.0,4.0,7,2,0.23209635416666666,no
+boundary-blind criterion,2.0,16.0,4.0,8,3,0.00146484375,no
+boundary-blind criterion,2.0,16.0,4.0,8,4,-0.0009765625,no
+boundary-blind criterion,2.4,8.0,1.0,6,3,0.15283203125,no
+boundary-blind criterion,2.4,8.0,1.0,6,5,0.20345052083333334,no
+boundary-blind criterion,2.4,8.0,1.0,7,2,0.234375,no
+boundary-blind criterion,2.4,8.0,1.0,8,3,0.007649739583333333,no
+boundary-blind criterion,2.4,8.0,1.0,8,4,0.0,no
+boundary-blind criterion,2.4,8.0,2.0,6,3,0.13834635416666666,no
+boundary-blind criterion,2.4,8.0,2.0,6,5,0.18815104166666666,no
+boundary-blind criterion,2.4,8.0,2.0,7,2,0.23697916666666666,no
+boundary-blind criterion,2.4,8.0,2.0,8,3,0.0048828125,no
+boundary-blind criterion,2.4,8.0,2.0,8,4,0.0,no
+boundary-blind criterion,2.4,8.0,4.0,6,3,0.1142578125,no
+boundary-blind criterion,2.4,8.0,4.0,6,5,0.1494140625,no
+boundary-blind criterion,2.4,8.0,4.0,7,2,0.23404947916666666,no
+boundary-blind criterion,2.4,8.0,4.0,8,3,0.0016276041666666667,no
+boundary-blind criterion,2.4,8.0,4.0,8,4,0.0,no
+boundary-blind criterion,2.4,12.0,1.0,6,3,0.14615885416666666,no
+boundary-blind criterion,2.4,12.0,1.0,6,5,0.1943359375,no
+boundary-blind criterion,2.4,12.0,1.0,7,2,0.18229166666666666,no
+boundary-blind criterion,2.4,12.0,1.0,8,3,0.01416015625,no
+boundary-blind criterion,2.4,12.0,1.0,8,4,-0.00048828125,no
+boundary-blind criterion,2.4,12.0,2.0,6,3,0.15999348958333334,yes
+boundary-blind criterion,2.4,12.0,2.0,6,5,0.2080078125,yes
+boundary-blind criterion,2.4,12.0,2.0,7,2,0.1943359375,yes
+boundary-blind criterion,2.4,12.0,2.0,8,3,0.011881510416666666,yes
+boundary-blind criterion,2.4,12.0,2.0,8,4,-0.00016276041666666666,yes
+boundary-blind criterion,2.4,12.0,4.0,6,3,0.16536458333333334,no
+boundary-blind criterion,2.4,12.0,4.0,6,5,0.22200520833333334,no
+boundary-blind criterion,2.4,12.0,4.0,7,2,0.208984375,no
+boundary-blind criterion,2.4,12.0,4.0,8,3,0.009440104166666666,no
+boundary-blind criterion,2.4,12.0,4.0,8,4,-0.00016276041666666666,no
+boundary-blind criterion,2.4,16.0,1.0,6,3,0.13313802083333334,no
+boundary-blind criterion,2.4,16.0,1.0,6,5,0.16861979166666666,no
+boundary-blind criterion,2.4,16.0,1.0,7,2,0.1640625,no
+boundary-blind criterion,2.4,16.0,1.0,8,3,0.005208333333333333,no
+boundary-blind criterion,2.4,16.0,1.0,8,4,-0.0078125,no
+boundary-blind criterion,2.4,16.0,2.0,6,3,0.14095052083333334,no
+boundary-blind criterion,2.4,16.0,2.0,6,5,0.17545572916666666,no
+boundary-blind criterion,2.4,16.0,2.0,7,2,0.17447916666666666,no
+boundary-blind criterion,2.4,16.0,2.0,8,3,0.005045572916666667,no
+boundary-blind criterion,2.4,16.0,2.0,8,4,-0.0078125,no
+boundary-blind criterion,2.4,16.0,4.0,6,3,0.1552734375,no
+boundary-blind criterion,2.4,16.0,4.0,6,5,0.20930989583333334,no
+boundary-blind criterion,2.4,16.0,4.0,7,2,0.19466145833333334,no
+boundary-blind criterion,2.4,16.0,4.0,8,3,0.00732421875,no
+boundary-blind criterion,2.4,16.0,4.0,8,4,-0.006673177083333333,no
+boundary-blind criterion,2.8,8.0,1.0,6,3,0.15592447916666666,no
+boundary-blind criterion,2.8,8.0,1.0,6,5,0.20768229166666666,no
+boundary-blind criterion,2.8,8.0,1.0,7,2,0.23763020833333334,no
+boundary-blind criterion,2.8,8.0,1.0,8,3,0.015625,no
+boundary-blind criterion,2.8,8.0,1.0,8,4,0.0,no
+boundary-blind criterion,2.8,8.0,2.0,6,3,0.142578125,no
+boundary-blind criterion,2.8,8.0,2.0,6,5,0.18977864583333334,no
+boundary-blind criterion,2.8,8.0,2.0,7,2,0.23567708333333334,no
+boundary-blind criterion,2.8,8.0,2.0,8,3,0.012369791666666666,no
+boundary-blind criterion,2.8,8.0,2.0,8,4,0.0,no
+boundary-blind criterion,2.8,8.0,4.0,6,3,0.123046875,no
+boundary-blind criterion,2.8,8.0,4.0,6,5,0.15397135416666666,no
+boundary-blind criterion,2.8,8.0,4.0,7,2,0.24446614583333334,no
+boundary-blind criterion,2.8,8.0,4.0,8,3,0.008626302083333334,no
+boundary-blind criterion,2.8,8.0,4.0,8,4,0.0,no
+boundary-blind criterion,2.8,12.0,1.0,6,3,0.14274088541666666,no
+boundary-blind criterion,2.8,12.0,1.0,6,5,0.19075520833333334,no
+boundary-blind criterion,2.8,12.0,1.0,7,2,0.1748046875,no
+boundary-blind criterion,2.8,12.0,1.0,8,3,0.021484375,no
+boundary-blind criterion,2.8,12.0,1.0,8,4,-0.0027669270833333335,no
+boundary-blind criterion,2.8,12.0,2.0,6,3,0.15169270833333334,no
+boundary-blind criterion,2.8,12.0,2.0,6,5,0.20279947916666666,no
+boundary-blind criterion,2.8,12.0,2.0,7,2,0.18391927083333334,no
+boundary-blind criterion,2.8,12.0,2.0,8,3,0.018717447916666668,no
+boundary-blind criterion,2.8,12.0,2.0,8,4,-0.0017903645833333333,no
+boundary-blind criterion,2.8,12.0,4.0,6,3,0.16796875,no
+boundary-blind criterion,2.8,12.0,4.0,6,5,0.21484375,no
+boundary-blind criterion,2.8,12.0,4.0,7,2,0.203125,no
+boundary-blind criterion,2.8,12.0,4.0,8,3,0.015950520833333332,no
+boundary-blind criterion,2.8,12.0,4.0,8,4,-0.0011393229166666667,no
+boundary-blind criterion,2.8,16.0,1.0,6,3,0.12825520833333334,no
+boundary-blind criterion,2.8,16.0,1.0,6,5,0.15592447916666666,no
+boundary-blind criterion,2.8,16.0,1.0,7,2,0.158203125,no
+boundary-blind criterion,2.8,16.0,1.0,8,3,0.00927734375,no
+boundary-blind criterion,2.8,16.0,1.0,8,4,-0.012369791666666666,no
+boundary-blind criterion,2.8,16.0,2.0,6,3,0.13720703125,no
+boundary-blind criterion,2.8,16.0,2.0,6,5,0.16861979166666666,no
+boundary-blind criterion,2.8,16.0,2.0,7,2,0.16666666666666666,no
+boundary-blind criterion,2.8,16.0,2.0,8,3,0.009928385416666666,no
+boundary-blind criterion,2.8,16.0,2.0,8,4,-0.012369791666666666,no
+boundary-blind criterion,2.8,16.0,4.0,6,3,0.15673828125,no
+boundary-blind criterion,2.8,16.0,4.0,6,5,0.19563802083333334,no
+boundary-blind criterion,2.8,16.0,4.0,7,2,0.1826171875,no
+boundary-blind criterion,2.8,16.0,4.0,8,3,0.010579427083333334,no
+boundary-blind criterion,2.8,16.0,4.0,8,4,-0.013834635416666666,no
+boundary-blind criterion,3.1,8.0,1.0,6,3,0.15641276041666666,no
+boundary-blind criterion,3.1,8.0,1.0,6,5,0.208984375,no
+boundary-blind criterion,3.1,8.0,1.0,7,2,0.2392578125,no
+boundary-blind criterion,3.1,8.0,1.0,8,3,0.02001953125,no
+boundary-blind criterion,3.1,8.0,1.0,8,4,0.0,no
+boundary-blind criterion,3.1,8.0,2.0,6,3,0.14697265625,no
+boundary-blind criterion,3.1,8.0,2.0,6,5,0.18977864583333334,no
+boundary-blind criterion,3.1,8.0,2.0,7,2,0.23600260416666666,no
+boundary-blind criterion,3.1,8.0,2.0,8,3,0.016276041666666668,no
+boundary-blind criterion,3.1,8.0,2.0,8,4,0.0,no
+boundary-blind criterion,3.1,8.0,4.0,6,3,0.12923177083333334,no
+boundary-blind criterion,3.1,8.0,4.0,6,5,0.15625,no
+boundary-blind criterion,3.1,8.0,4.0,7,2,0.2451171875,no
+boundary-blind criterion,3.1,8.0,4.0,8,3,0.01171875,no
+boundary-blind criterion,3.1,8.0,4.0,8,4,0.0,no
+boundary-blind criterion,3.1,12.0,1.0,6,3,0.14176432291666666,no
+boundary-blind criterion,3.1,12.0,1.0,6,5,0.1884765625,no
+boundary-blind criterion,3.1,12.0,1.0,7,2,0.17643229166666666,no
+boundary-blind criterion,3.1,12.0,1.0,8,3,0.025227864583333332,no
+boundary-blind criterion,3.1,12.0,1.0,8,4,-0.0026041666666666665,no
+boundary-blind criterion,3.1,12.0,2.0,6,3,0.1513671875,no
+boundary-blind criterion,3.1,12.0,2.0,6,5,0.19466145833333334,no
+boundary-blind criterion,3.1,12.0,2.0,7,2,0.181640625,no
+boundary-blind criterion,3.1,12.0,2.0,8,3,0.024251302083333332,no
+boundary-blind criterion,3.1,12.0,2.0,8,4,-0.0022786458333333335,no
+boundary-blind criterion,3.1,12.0,4.0,6,3,0.16829427083333334,no
+boundary-blind criterion,3.1,12.0,4.0,6,5,0.21256510416666666,no
+boundary-blind criterion,3.1,12.0,4.0,7,2,0.19954427083333334,no
+boundary-blind criterion,3.1,12.0,4.0,8,3,0.020182291666666668,no
+boundary-blind criterion,3.1,12.0,4.0,8,4,-0.0016276041666666667,no
+boundary-blind criterion,3.1,16.0,1.0,6,3,0.12744140625,no
+boundary-blind criterion,3.1,16.0,1.0,6,5,0.15169270833333334,no
+boundary-blind criterion,3.1,16.0,1.0,7,2,0.15592447916666666,no
+boundary-blind criterion,3.1,16.0,1.0,8,3,0.014973958333333334,no
+boundary-blind criterion,3.1,16.0,1.0,8,4,-0.01513671875,no
+boundary-blind criterion,3.1,16.0,2.0,6,3,0.13590494791666666,no
+boundary-blind criterion,3.1,16.0,2.0,6,5,0.16341145833333334,no
+boundary-blind criterion,3.1,16.0,2.0,7,2,0.1650390625,no
+boundary-blind criterion,3.1,16.0,2.0,8,3,0.015787760416666668,no
+boundary-blind criterion,3.1,16.0,2.0,8,4,-0.01513671875,no
+boundary-blind criterion,3.1,16.0,4.0,6,3,0.15413411458333334,no
+boundary-blind criterion,3.1,16.0,4.0,6,5,0.19075520833333334,no
+boundary-blind criterion,3.1,16.0,4.0,7,2,0.177734375,no
+boundary-blind criterion,3.1,16.0,4.0,8,3,0.013346354166666666,no
+boundary-blind criterion,3.1,16.0,4.0,8,4,-0.014811197916666666,no
+boundary-aware criterion,2.0,8.0,1.0,6,3,-0.15592447916666666,no
+boundary-aware criterion,2.0,8.0,1.0,6,5,-0.1826171875,no
+boundary-aware criterion,2.0,8.0,1.0,7,2,-0.2884114583333333,no
+boundary-aware criterion,2.0,8.0,1.0,8,3,-0.6416015625,no
+boundary-aware criterion,2.0,8.0,1.0,8,4,-0.20328776041666666,no
+boundary-aware criterion,2.0,8.0,2.0,6,3,-0.3102213541666667,no
+boundary-aware criterion,2.0,8.0,2.0,6,5,-0.3317057291666667,no
+boundary-aware criterion,2.0,8.0,2.0,7,2,-0.4228515625,no
+boundary-aware criterion,2.0,8.0,2.0,8,3,-0.6944986979166666,no
+boundary-aware criterion,2.0,8.0,2.0,8,4,-0.2657877604166667,no
+boundary-aware criterion,2.0,8.0,4.0,6,3,-0.5314127604166666,no
+boundary-aware criterion,2.0,8.0,4.0,6,5,-0.5869140625,no
+boundary-aware criterion,2.0,8.0,4.0,7,2,-0.4938151041666667,no
+boundary-aware criterion,2.0,8.0,4.0,8,3,-0.765625,no
+boundary-aware criterion,2.0,8.0,4.0,8,4,-0.3053385416666667,no
+boundary-aware criterion,2.0,12.0,1.0,6,3,-0.07763671875,no
+boundary-aware criterion,2.0,12.0,1.0,6,5,-0.08658854166666667,no
+boundary-aware criterion,2.0,12.0,1.0,7,2,-0.20865885416666666,no
+boundary-aware criterion,2.0,12.0,1.0,8,3,-0.4855143229166667,no
+boundary-aware criterion,2.0,12.0,1.0,8,4,-0.4593098958333333,no
+boundary-aware criterion,2.0,12.0,2.0,6,3,-0.18326822916666666,no
+boundary-aware criterion,2.0,12.0,2.0,6,5,-0.15494791666666666,no
+boundary-aware criterion,2.0,12.0,2.0,7,2,-0.3268229166666667,no
+boundary-aware criterion,2.0,12.0,2.0,8,3,-0.5830078125,no
+boundary-aware criterion,2.0,12.0,2.0,8,4,-0.5364583333333334,no
+boundary-aware criterion,2.0,12.0,4.0,6,3,-0.42236328125,no
+boundary-aware criterion,2.0,12.0,4.0,6,5,-0.375,no
+boundary-aware criterion,2.0,12.0,4.0,7,2,-0.5029296875,no
+boundary-aware criterion,2.0,12.0,4.0,8,3,-0.7682291666666666,no
+boundary-aware criterion,2.0,12.0,4.0,8,4,-0.6339518229166666,no
+boundary-aware criterion,2.0,16.0,1.0,6,3,-0.062174479166666664,no
+boundary-aware criterion,2.0,16.0,1.0,6,5,-0.06803385416666667,no
+boundary-aware criterion,2.0,16.0,1.0,7,2,-0.18587239583333334,no
+boundary-aware criterion,2.0,16.0,1.0,8,3,-0.392578125,no
+boundary-aware criterion,2.0,16.0,1.0,8,4,-0.5564778645833334,no
+boundary-aware criterion,2.0,16.0,2.0,6,3,-0.14892578125,no
+boundary-aware criterion,2.0,16.0,2.0,6,5,-0.12044270833333333,no
+boundary-aware criterion,2.0,16.0,2.0,7,2,-0.2822265625,no
+boundary-aware criterion,2.0,16.0,2.0,8,3,-0.47509765625,no
+boundary-aware criterion,2.0,16.0,2.0,8,4,-0.64404296875,no
+boundary-aware criterion,2.0,16.0,4.0,6,3,-0.3938802083333333,no
+boundary-aware criterion,2.0,16.0,4.0,6,5,-0.3287760416666667,no
+boundary-aware criterion,2.0,16.0,4.0,7,2,-0.4537760416666667,no
+boundary-aware criterion,2.0,16.0,4.0,8,3,-0.67138671875,no
+boundary-aware criterion,2.0,16.0,4.0,8,4,-0.77392578125,no
+boundary-aware criterion,2.4,8.0,1.0,6,3,-0.11897786458333333,no
+boundary-aware criterion,2.4,8.0,1.0,6,5,-0.14518229166666666,no
+boundary-aware criterion,2.4,8.0,1.0,7,2,-0.24739583333333334,no
+boundary-aware criterion,2.4,8.0,1.0,8,3,-0.625,no
+boundary-aware criterion,2.4,8.0,1.0,8,4,-0.18017578125,no
+boundary-aware criterion,2.4,8.0,2.0,6,3,-0.23323567708333334,no
+boundary-aware criterion,2.4,8.0,2.0,6,5,-0.24934895833333334,no
+boundary-aware criterion,2.4,8.0,2.0,7,2,-0.3567708333333333,no
+boundary-aware criterion,2.4,8.0,2.0,8,3,-0.6785481770833334,no
+boundary-aware criterion,2.4,8.0,2.0,8,4,-0.2421875,no
+boundary-aware criterion,2.4,8.0,4.0,6,3,-0.4002278645833333,no
+boundary-aware criterion,2.4,8.0,4.0,6,5,-0.4749348958333333,no
+boundary-aware criterion,2.4,8.0,4.0,7,2,-0.4518229166666667,no
+boundary-aware criterion,2.4,8.0,4.0,8,3,-0.76953125,no
+boundary-aware criterion,2.4,8.0,4.0,8,4,-0.2937825520833333,no
+boundary-aware criterion,2.4,12.0,1.0,6,3,-0.0634765625,no
+boundary-aware criterion,2.4,12.0,1.0,6,5,-0.07356770833333333,no
+boundary-aware criterion,2.4,12.0,1.0,7,2,-0.18880208333333334,no
+boundary-aware criterion,2.4,12.0,1.0,8,3,-0.4697265625,no
+boundary-aware criterion,2.4,12.0,1.0,8,4,-0.4402669270833333,no
+boundary-aware criterion,2.4,12.0,2.0,6,3,-0.12727864583333334,yes
+boundary-aware criterion,2.4,12.0,2.0,6,5,-0.1142578125,yes
+boundary-aware criterion,2.4,12.0,2.0,7,2,-0.2587890625,yes
+boundary-aware criterion,2.4,12.0,2.0,8,3,-0.5621744791666666,yes
+boundary-aware criterion,2.4,12.0,2.0,8,4,-0.5208333333333334,yes
+boundary-aware criterion,2.4,12.0,4.0,6,3,-0.2696940104166667,no
+boundary-aware criterion,2.4,12.0,4.0,6,5,-0.24283854166666666,no
+boundary-aware criterion,2.4,12.0,4.0,7,2,-0.4215494791666667,no
+boundary-aware criterion,2.4,12.0,4.0,8,3,-0.73876953125,no
+boundary-aware criterion,2.4,12.0,4.0,8,4,-0.6140950520833334,no
+boundary-aware criterion,2.4,16.0,1.0,6,3,-0.050618489583333336,no
+boundary-aware criterion,2.4,16.0,1.0,6,5,-0.056966145833333336,no
+boundary-aware criterion,2.4,16.0,1.0,7,2,-0.16927083333333334,no
+boundary-aware criterion,2.4,16.0,1.0,8,3,-0.3748372395833333,no
+boundary-aware criterion,2.4,16.0,1.0,8,4,-0.5315755208333334,no
+boundary-aware criterion,2.4,16.0,2.0,6,3,-0.10367838541666667,no
+boundary-aware criterion,2.4,16.0,2.0,6,5,-0.08626302083333333,no
+boundary-aware criterion,2.4,16.0,2.0,7,2,-0.22916666666666666,no
+boundary-aware criterion,2.4,16.0,2.0,8,3,-0.4508463541666667,no
+boundary-aware criterion,2.4,16.0,2.0,8,4,-0.6207682291666666,no
+boundary-aware criterion,2.4,16.0,4.0,6,3,-0.23356119791666666,no
+boundary-aware criterion,2.4,16.0,4.0,6,5,-0.20540364583333334,no
+boundary-aware criterion,2.4,16.0,4.0,7,2,-0.3619791666666667,no
+boundary-aware criterion,2.4,16.0,4.0,8,3,-0.6246744791666666,no
+boundary-aware criterion,2.4,16.0,4.0,8,4,-0.75,no
+boundary-aware criterion,2.8,8.0,1.0,6,3,-0.1025390625,no
+boundary-aware criterion,2.8,8.0,1.0,6,5,-0.12858072916666666,no
+boundary-aware criterion,2.8,8.0,1.0,7,2,-0.23665364583333334,no
+boundary-aware criterion,2.8,8.0,1.0,8,3,-0.5983072916666666,no
+boundary-aware criterion,2.8,8.0,1.0,8,4,-0.16634114583333334,no
+boundary-aware criterion,2.8,8.0,2.0,6,3,-0.20279947916666666,no
+boundary-aware criterion,2.8,8.0,2.0,6,5,-0.21451822916666666,no
+boundary-aware criterion,2.8,8.0,2.0,7,2,-0.3238932291666667,no
+boundary-aware criterion,2.8,8.0,2.0,8,3,-0.6533203125,no
+boundary-aware criterion,2.8,8.0,2.0,8,4,-0.22770182291666666,no
+boundary-aware criterion,2.8,8.0,4.0,6,3,-0.3600260416666667,no
+boundary-aware criterion,2.8,8.0,4.0,6,5,-0.431640625,no
+boundary-aware criterion,2.8,8.0,4.0,7,2,-0.4114583333333333,no
+boundary-aware criterion,2.8,8.0,4.0,8,3,-0.7361653645833334,no
+boundary-aware criterion,2.8,8.0,4.0,8,4,-0.2877604166666667,no
+boundary-aware criterion,2.8,12.0,1.0,6,3,-0.058430989583333336,no
+boundary-aware criterion,2.8,12.0,1.0,6,5,-0.0693359375,no
+boundary-aware criterion,2.8,12.0,1.0,7,2,-0.18229166666666666,no
+boundary-aware criterion,2.8,12.0,1.0,8,3,-0.4475911458333333,no
+boundary-aware criterion,2.8,12.0,1.0,8,4,-0.4306640625,no
+boundary-aware criterion,2.8,12.0,2.0,6,3,-0.11002604166666667,no
+boundary-aware criterion,2.8,12.0,2.0,6,5,-0.10546875,no
+boundary-aware criterion,2.8,12.0,2.0,7,2,-0.24381510416666666,no
+boundary-aware criterion,2.8,12.0,2.0,8,3,-0.5328776041666666,no
+boundary-aware criterion,2.8,12.0,2.0,8,4,-0.5135091145833334,no
+boundary-aware criterion,2.8,12.0,4.0,6,3,-0.23225911458333334,no
+boundary-aware criterion,2.8,12.0,4.0,6,5,-0.2109375,no
+boundary-aware criterion,2.8,12.0,4.0,7,2,-0.3743489583333333,no
+boundary-aware criterion,2.8,12.0,4.0,8,3,-0.705078125,no
+boundary-aware criterion,2.8,12.0,4.0,8,4,-0.6144205729166666,no
+boundary-aware criterion,2.8,16.0,1.0,6,3,-0.047037760416666664,no
+boundary-aware criterion,2.8,16.0,1.0,6,5,-0.053385416666666664,no
+boundary-aware criterion,2.8,16.0,1.0,7,2,-0.1640625,no
+boundary-aware criterion,2.8,16.0,1.0,8,3,-0.3546549479166667,no
+boundary-aware criterion,2.8,16.0,1.0,8,4,-0.5166015625,no
+boundary-aware criterion,2.8,16.0,2.0,6,3,-0.09309895833333333,no
+boundary-aware criterion,2.8,16.0,2.0,6,5,-0.07845052083333333,no
+boundary-aware criterion,2.8,16.0,2.0,7,2,-0.22102864583333334,no
+boundary-aware criterion,2.8,16.0,2.0,8,3,-0.4248046875,no
+boundary-aware criterion,2.8,16.0,2.0,8,4,-0.60302734375,no
+boundary-aware criterion,2.8,16.0,4.0,6,3,-0.19612630208333334,no
+boundary-aware criterion,2.8,16.0,4.0,6,5,-0.17643229166666666,no
+boundary-aware criterion,2.8,16.0,4.0,7,2,-0.3232421875,no
+boundary-aware criterion,2.8,16.0,4.0,8,3,-0.5900065104166666,no
+boundary-aware criterion,2.8,16.0,4.0,8,4,-0.73974609375,no
+boundary-aware criterion,3.1,8.0,1.0,6,3,-0.09456380208333333,no
+boundary-aware criterion,3.1,8.0,1.0,6,5,-0.12434895833333333,no
+boundary-aware criterion,3.1,8.0,1.0,7,2,-0.2314453125,no
+boundary-aware criterion,3.1,8.0,1.0,8,3,-0.5945638020833334,no
+boundary-aware criterion,3.1,8.0,1.0,8,4,-0.16455078125,no
+boundary-aware criterion,3.1,8.0,2.0,6,3,-0.18050130208333334,no
+boundary-aware criterion,3.1,8.0,2.0,6,5,-0.20345052083333334,no
+boundary-aware criterion,3.1,8.0,2.0,7,2,-0.3131510416666667,no
+boundary-aware criterion,3.1,8.0,2.0,8,3,-0.6476236979166666,no
+boundary-aware criterion,3.1,8.0,2.0,8,4,-0.22607421875,no
+boundary-aware criterion,3.1,8.0,4.0,6,3,-0.32470703125,no
+boundary-aware criterion,3.1,8.0,4.0,6,5,-0.4078776041666667,no
+boundary-aware criterion,3.1,8.0,4.0,7,2,-0.3850911458333333,no
+boundary-aware criterion,3.1,8.0,4.0,8,3,-0.72607421875,no
+boundary-aware criterion,3.1,8.0,4.0,8,4,-0.2869466145833333,no
+boundary-aware criterion,3.1,12.0,1.0,6,3,-0.056477864583333336,no
+boundary-aware criterion,3.1,12.0,1.0,6,5,-0.068359375,no
+boundary-aware criterion,3.1,12.0,1.0,7,2,-0.17936197916666666,no
+boundary-aware criterion,3.1,12.0,1.0,8,3,-0.4451497395833333,no
+boundary-aware criterion,3.1,12.0,1.0,8,4,-0.4274088541666667,no
+boundary-aware criterion,3.1,12.0,2.0,6,3,-0.10465494791666667,no
+boundary-aware criterion,3.1,12.0,2.0,6,5,-0.10286458333333333,no
+boundary-aware criterion,3.1,12.0,2.0,7,2,-0.23860677083333334,no
+boundary-aware criterion,3.1,12.0,2.0,8,3,-0.5283203125,no
+boundary-aware criterion,3.1,12.0,2.0,8,4,-0.509765625,no
+boundary-aware criterion,3.1,12.0,4.0,6,3,-0.21402994791666666,no
+boundary-aware criterion,3.1,12.0,4.0,6,5,-0.19889322916666666,no
+boundary-aware criterion,3.1,12.0,4.0,7,2,-0.3544921875,no
+boundary-aware criterion,3.1,12.0,4.0,8,3,-0.6964518229166666,no
+boundary-aware criterion,3.1,12.0,4.0,8,4,-0.6124674479166666,no
+boundary-aware criterion,3.1,16.0,1.0,6,3,-0.045247395833333336,no
+boundary-aware criterion,3.1,16.0,1.0,6,5,-0.052734375,no
+boundary-aware criterion,3.1,16.0,1.0,7,2,-0.16178385416666666,no
+boundary-aware criterion,3.1,16.0,1.0,8,3,-0.3528645833333333,no
+boundary-aware criterion,3.1,16.0,1.0,8,4,-0.51171875,no
+boundary-aware criterion,3.1,16.0,2.0,6,3,-0.08902994791666667,no
+boundary-aware criterion,3.1,16.0,2.0,6,5,-0.07552083333333333,no
+boundary-aware criterion,3.1,16.0,2.0,7,2,-0.21744791666666666,no
+boundary-aware criterion,3.1,16.0,2.0,8,3,-0.4212239583333333,no
+boundary-aware criterion,3.1,16.0,2.0,8,4,-0.59765625,no
+boundary-aware criterion,3.1,16.0,4.0,6,3,-0.185546875,no
+boundary-aware criterion,3.1,16.0,4.0,6,5,-0.1689453125,no
+boundary-aware criterion,3.1,16.0,4.0,7,2,-0.3111979166666667,no
+boundary-aware criterion,3.1,16.0,4.0,8,3,-0.5818684895833334,no
+boundary-aware criterion,3.1,16.0,4.0,8,4,-0.7361653645833334,no

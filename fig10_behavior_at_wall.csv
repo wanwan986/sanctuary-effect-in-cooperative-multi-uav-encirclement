@@ -1,0 +1,16 @@
+target_speed_mps,target_acceleration_mps2,seed_block,training,trained_under,share_of_wall_steps_all_in_altitude_band,altitude_range_at_wall_m,share_of_episodes_target_left_wall,test_episodes
+6,3,1,standard,boundary-blind,0.9509441069830955,7.326806782906005,0.0,256
+6,3,2,standard,boundary-blind,0.9473494831224655,8.191302642623423,0.0,256
+6,3,1,adversarial,boundary-blind,0.44528492183560264,14.006535459729884,0.0859375,256
+6,3,2,adversarial,boundary-blind,0.29521790118338287,13.315898048525959,0.25,256
+8,3,1,standard,boundary-blind,0.951367622624077,9.416741149987272,0.0,256
+8,3,2,standard,boundary-blind,0.9238919776412574,7.448165606501138,0.0,256
+8,3,1,adversarial,boundary-blind,0.08221306228238637,23.355239853549307,0.03125,256
+8,3,2,adversarial,boundary-blind,0.2776561328009577,19.651409297365277,0.0546875,256
+8,4,1,standard,boundary-blind,0.8929290998132271,9.26100170312721,0.0,256
+8,4,2,standard,boundary-blind,0.7614718646507223,11.564534836725258,0.0,256
+8,4,1,adversarial,boundary-blind,0.22576948505105415,17.137794849042947,0.0,256
+8,4,2,adversarial,boundary-blind,0.05597064220183486,24.73364956266071,0.01171875,256
+8,3,1,adversarial,boundary-aware,0.9352356340271071,,,1024
+8,3,2,adversarial,boundary-aware,0.972692130763181,,,1024
+8,3,3,adversarial,boundary-aware,0.9428937093677836,,,1024
